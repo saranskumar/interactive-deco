@@ -1,0 +1,84 @@
+{
+  "keys": [
+    {
+      "id": "k_86591",
+      "name": "Key 5",
+      "rect": [
+        1002,
+        81,
+        1098,
+        134
+      ],
+      "sound_type": "tone",
+      "note": "E4",
+      "freq": 329.63,
+      "file_path": "",
+      "start_sec": 0.0,
+      "duration_sec": 2.0
+    },
+    {
+      "id": "k_88048",
+      "name": "Key 6",
+      "rect": [
+        962,
+        395,
+        1068,
+        492
+      ],
+      "sound_type": "tone",
+      "note": "G4",
+      "freq": 392.0,
+      "file_path": "",
+      "start_sec": 0.0,
+      "duration_sec": 2.0
+    },
+    {
+      "id": "k_89448",
+      "name": "Key 7",
+      "rect": [
+        1107,
+        211,
+        1206,
+        280
+      ],
+      "sound_type": "tone",
+      "note": "G4",
+      "freq": 392.0,
+      "file_path": "",
+      "start_sec": 0.0,
+      "duration_sec": 2.0
+    },
+    {
+      "id": "k_91487",
+      "name": "Key 8",
+      "rect": [
+        1148,
+        401,
+        1172,
+        713
+      ],
+      "sound_type": "tone",
+      "note": "G4",
+      "freq": 392.0,
+      "file_path": "",
+      "start_sec": 0.0,
+      "duration_sec": 2.0
+    },
+    {
+      "id": "k_93583",
+      "name": "Key 9",
+      "rect": [
+        960,
+        332,
+        1261,
+        365
+      ],
+      "sound_type": "tone",
+      "note": "G#4",
+      "freq": 415.3,
+      "file_path": "",
+      "start_sec": 0.0,
+      "duration_sec": 2.0
+    }
+  ]
+}
