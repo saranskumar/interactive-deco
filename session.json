@@ -79,6 +79,22 @@
       "file_path": "",
       "start_sec": 0.0,
       "duration_sec": 2.0
+    },
+    {
+      "id": "k_771681",
+      "name": "Key 6",
+      "rect": [
+        47,
+        67,
+        908,
+        720
+      ],
+      "sound_type": "tone",
+      "note": "F4",
+      "freq": 349.23,
+      "file_path": "",
+      "start_sec": 0.0,
+      "duration_sec": 2.0
     }
   ]
 }
